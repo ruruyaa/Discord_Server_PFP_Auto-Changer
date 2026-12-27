@@ -88,7 +88,7 @@ Replit users can remove the local `.env` workflow and use Replit's Secrets featu
 
 ## License
 
-This project is licensed under the [MIT License](LICENSE).
+This project is licensed under the [WTFPL](https://choosealicense.com/licenses/wtfpl/)
 
 Code provided by **[Aman](https://github.com/execaman)**.
 Published by **[R.Panja](https://github.com/rpanjacodes)**.
